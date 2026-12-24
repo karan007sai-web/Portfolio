@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: karan-sai-portfolio
+    runtime: static
+    branch: main
+    buildCommand: mkdir -p dist && cp -R index.html style.css app.js data.js assets dist/
+    staticPublishPath: ./dist
